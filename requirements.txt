@@ -1,0 +1,17 @@
+# Medical LLM Fine-Tuning — Requirements
+# Install: pip install -r requirements.txt
+
+# ── Demo UI
+streamlit>=1.32.0
+
+# ── Model inference
+transformers>=4.40.0
+torch>=2.1.0
+accelerate>=0.30.0
+huggingface_hub>=0.22.0
+
+# ── Fine-tuning (only needed for Colab training, not the demo)
+# peft==0.10.0
+# trl==0.8.6
+# bitsandbytes==0.43.1
+# datasets==2.19.0
